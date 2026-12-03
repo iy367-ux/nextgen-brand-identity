@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" width="2560" height="1440" fill="none" role="img" aria-label="BESPOKE by NextGen Technologies YouTube Banner">
+  <defs>
+    
+    <pattern id="bespoke-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+
+    
+    <radialGradient id="center-glow" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#1A1F2B" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="1" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect width="2560" height="1440" fill="#000000" />
+  <rect width="2560" height="1440" fill="url(#center-glow)" />
+  <rect width="2560" height="1440" fill="url(#bespoke-grid)" />
+
+  
+  <line x1="280" y1="508" x2="2280" y2="508" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+  <line x1="280" y1="932" x2="2280" y2="932" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+
+  
+  
+  
+  <g transform="translate(650, 616)">
+    
+    <g transform="translate(0, 0) scale(3.35)">
+      <path d="M12 10H22V62H12V10Z" fill="#FFFFFF" />
+      <path d="M26 10H44C51.732 10 58 15.8203 58 23C58 27.6486 55.3771 31.7247 51.4348 33.9983L26 24.5V10Z" fill="#FFFFFF" />
+      <path d="M26 30.5L54.5 41.2C57.9 43.5 60 47.3 60 51.5C60 57.299 55.299 62 49.5 62H26V30.5Z" fill="#FFFFFF" />
+    </g>
+
+    
+    <line x1="248" y1="24" x2="248" y2="196" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2" />
+
+    
+    <text x="296" y="102" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Inter&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-size="82" font-weight="800" letter-spacing="0.22em">
+      BESPOKE
+    </text>
+
+    
+    <text x="300" y="146" fill="#FFFFFF" opacity="0.65" font-family="-apple-system, BlinkMacSystemFont, &#39;Inter&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-size="24" font-weight="600" letter-spacing="0.32em">
+      BY NEXTGEN TECHNOLOGIES
+    </text>
+
+    
+    <rect x="300" y="176" width="72" height="5" rx="2.5" fill="#C47A50" />
+    <text x="392" y="185" fill="#C47A50" font-family="-apple-system, BlinkMacSystemFont, &#39;Inter&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-size="18" font-weight="600" letter-spacing="0.22em">
+      CURATED HARDWARE · NAIROBI
+    </text>
+  </g>
+</svg>

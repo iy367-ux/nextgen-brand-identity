@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 56" width="320" height="56" fill="none">
+  <g fill="#11151D" transform="scale(0.78) translate(0, 0)">
+    <path d="M12 10H22V62H12V10Z" />
+    <path d="M26 10H44C51.732 10 58 15.8203 58 23C58 27.6486 55.3771 31.7247 51.4348 33.9983L26 24.5V10Z" />
+    <path d="M26 30.5L54.5 41.2C57.9 43.5 60 47.3 60 51.5C60 57.299 55.299 62 49.5 62H26V30.5Z" />
+  </g>
+
+  <line x1="60" y1="10" x2="60" y2="46" stroke="#354353" stroke-opacity="0.3" stroke-width="1.2" />
+
+  <text x="74" y="30" fill="#11151D" font-family="-apple-system, BlinkMacSystemFont, &#39;Inter&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-size="20" font-weight="800" letter-spacing="0.2em">
+    BESPOKE
+  </text>
+  <text x="75" y="43" fill="#354353" font-family="-apple-system, BlinkMacSystemFont, &#39;Inter&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-size="8" font-weight="600" letter-spacing="0.25em">
+    BY NEXTGEN TECHNOLOGIES
+  </text>
+</svg>

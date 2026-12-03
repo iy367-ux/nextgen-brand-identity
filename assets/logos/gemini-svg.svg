@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" width="360" height="72" fill="none" role="img" aria-label="BESPOKE by NextGen Technologies">
+  <g fill="currentColor">
+    
+    <path d="M12 10H22V62H12V10Z" />
+    
+    <path d="M26 10H44C51.732 10 58 15.8203 58 23C58 27.6486 55.3771 31.7247 51.4348 33.9983L26 24.5V10Z" />
+    
+    <path d="M26 30.5L54.5 41.2C57.9 43.5 60 47.3 60 51.5C60 57.299 55.299 62 49.5 62H26V30.5Z" />
+  </g>
+
+  
+  <line x1="78" y1="14" x2="78" y2="58" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
+
+  
+  <text x="96" y="38" fill="currentColor" font-family="-apple-system, BlinkMacSystemFont, &#39;Inter&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-size="25" font-weight="800" letter-spacing="0.22em">
+    BESPOKE
+  </text>
+
+  
+  <text x="97" y="54" fill="currentColor" opacity="0.6" font-family="-apple-system, BlinkMacSystemFont, &#39;Inter&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.28em">
+    BY NEXTGEN TECHNOLOGIES
+  </text>
+</svg>
