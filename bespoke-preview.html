@@ -1840,6 +1840,10 @@ body{background-color:var(--bg);color:var(--text);font-family:var(--body);backgr
 :root[data-theme="light"] body{background-image:radial-gradient(ellipse 900px 500px at 15% -5%,rgba(216,121,69,.055),transparent 60%),radial-gradient(ellipse 700px 500px at 100% 10%,rgba(23,26,24,.025),transparent 60%)}
 header.topbar{background:rgba(23,26,24,.68)}header.topbar.scrolled{background:rgba(23,26,24,.94)}
 :root[data-theme="light"] header.topbar{background:rgba(242,240,233,.72)}:root[data-theme="light"] header.topbar.scrolled{background:rgba(242,240,233,.96)}
+
+.catalogue-disclaimer{max-width:1220px;margin:0 auto;padding:16px 28px;color:var(--text-dim);font-size:.84rem;line-height:1.65;border-bottom:1px solid var(--line);background:var(--surface,transparent)}
+.catalogue-disclaimer strong{color:var(--text);font-weight:700;margin-right:5px}
+@media(max-width:520px){.catalogue-disclaimer{padding:14px 20px;font-size:.78rem}}
 /* Match the approved live-site logo sizing and theme treatment. */
 .topbar .logo img.bespoke-lockup{
   display:block;width:245px;height:auto;max-width:245px;max-height:58px;
@@ -1906,13 +1910,13 @@ button,.btn,.whatsapp-btn,.primary-btn,.checkout-btn{font-family:var(--body)}
     <div class="hero-100-copy">
       <div class="hero-100-eyebrow"><span></span> NEXTGEN TECHNOLOGIES</div>
       <h1>Tech that fits<br><em>your world.</em></h1>
-      <p class="hero-100-lead">Phones, laptops, tablets and everyday essentials — selected with purpose, priced clearly, and ready to order in Nairobi.</p>
+      <p class="hero-100-lead">Phones, laptops, tablets and everyday essentials — selected with purpose and ready to explore in Nairobi.</p>
       <div class="hero-100-actions">
         <a href="#catalog" class="hero-100-primary">Browse the collection <b>↗</b></a>
         <a href="https://wa.me/254705866886" target="_blank" rel="noopener" class="hero-100-secondary">Talk to us on WhatsApp</a>
       </div>
       <div class="hero-100-proof">
-        <div><strong>01</strong><span>Clear prices</span></div>
+        <div><strong>01</strong><span>Helpful guidance</span></div>
         <div><strong>02</strong><span>Authentic devices</span></div>
         <div><strong>03</strong><span>Nairobi pickup</span></div>
       </div>
@@ -1975,6 +1979,7 @@ button,.btn,.whatsapp-btn,.primary-btn,.checkout-btn{font-family:var(--body)}
   </div>
 </div>
 
+<aside class="catalogue-disclaimer" role="note"><strong>Please confirm before ordering.</strong> Catalogue prices and specifications may be out of date. WhatsApp us to confirm the latest price, availability and specifications for any device.</aside>
 <main id="results"></main>
 
 <div class="empty-state" id="emptyState">
@@ -2049,7 +2054,7 @@ button,.btn,.whatsapp-btn,.primary-btn,.checkout-btn{font-family:var(--body)}
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2026 NextGen Technologies. Prices in KSh, updated regularly.</span>
+    <span>© 2026 NextGen Technologies. Catalogue information may change; confirm current details on WhatsApp.</span>
     <span>+254 705 866 886 · idreesyahya04@gmail.com</span>
   </div>
 </footer>
@@ -3133,10 +3138,6 @@ function openDetail(p){
           <button class="detail-add-btn" id="detailAddBtn" ${p.oos ? 'disabled' : ''}>${p.oos ? 'Unavailable' : '+ Add to cart'}</button>
           <a class="detail-wa-btn" id="detailWaBtn" target="_blank" rel="noopener">💬 Order on WhatsApp</a>
         </div>
-        <div class="detail-payments">
-          <span>Secure checkout options</span>
-          <span>Cash</span><span>M-Pesa</span><span>WhatsApp</span>
-        </div>
       </div>
 
       ${highlights ? `<div class="detail-highlights">${highlights}</div>` : ''}
@@ -3146,7 +3147,7 @@ function openDetail(p){
         <div class="detail-spec-grid">${specs}</div>
       </div>
 
-      <div class="detail-note">Prices in KSh, cash or M-Pesa. Message us on WhatsApp to confirm availability before visiting.</div>
+      <div class="detail-note">Catalogue prices and specifications may be out of date. WhatsApp us to confirm the latest details and availability before ordering.</div>
     </div>
   `;
 
