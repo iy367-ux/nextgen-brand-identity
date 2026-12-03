@@ -1,69 +1,84 @@
-# NextGen Technologies — Brand Identity
+# BESPOKE by NextGen Technologies
 
-Private working space for the NextGen Technologies rebrand.
+**Technology, thoughtfully chosen.**
 
-## Brand direction
+BESPOKE is a curated technology storefront from NextGen Technologies. It presents useful, well-chosen hardware through a sharp, editorial shopping experience—putting products, specifications, and pricing first.
 
-Build a memorable, trustworthy technology retail brand with a distinctive standalone symbol and a polished, premium shopping experience. The identity should feel considered and professional without making the store difficult to use.
+This private repository is the working space for the BESPOKE brand identity and beta website, ahead of production deployment to Netlify.
 
-## Current design decisions
+## Brand positioning
 
-- **Theme:** dark-first, with a complete light-mode alternative.
-- **Display type:** Playfair Display.
-- **Body and interface:** Manrope.
-- **Technical details and prices:** IBM Plex Mono.
-- **Colour system:** warm near-black and brown surfaces, ivory text, muted warm neutrals, and restrained antique-gold accents.
-- **Layout principle:** use a 60–30–10 balance; gold is an accent, not the dominant colour.
-- **Logo principle:** the symbol must work independently, at small sizes, and in a single colour.
+BESPOKE is hardware-first, considered, and quietly confident. The experience should feel like a premium technology retailer rather than a generic electronics catalogue.
 
-## Colour tokens
+### Brand principles
 
-### Dark theme
+- **Clarity over clutter:** keep the interface focused so products and prices do the talking.
+- **Editorial, not ornamental:** use strong typography, deliberate spacing, and restrained visual details.
+- **Hardware-first:** product imagery, specifications, and useful information take priority.
+- **Trust through restraint:** avoid exaggerated claims, visual noise, and unnecessary decoration.
+- **Practical luxury:** premium presentation should never make browsing or buying harder.
 
-| Token | Hex |
-|---|---|
-| Background | `#0d0b08` |
-| Background secondary | `#0a0806` |
-| Surface | `#18140f` |
-| Surface raised | `#211a12` |
-| Border | `#2c2418` |
-| Text | `#f6efe2` |
-| Muted text | `#a89a7f` |
-| Accent | `#d9a63c` |
-| Accent highlight | `#f0c369` |
-| Accent dim | `#8a6a26` |
-| Accent text | `#181103` |
-| Success | `#3fae7c` |
-| Error | `#e2604a` |
+## Visual identity
 
-### Light theme
+### Colour direction
 
-| Token | Hex |
-|---|---|
-| Background | `#faf5ea` |
-| Background secondary | `#f2ead7` |
-| Surface | `#ffffff` |
-| Surface raised | `#f7f1e3` |
-| Border | `#e9dfc7` |
-| Text | `#211a10` |
-| Muted text | `#7d7059` |
-| Accent | `#b3821b` |
-| Accent highlight | `#8f6712` |
-| Accent dim | `#c9a75e` |
-| Accent text | `#fffaf0` |
-| Success | `#2c8a5f` |
-| Error | `#c2543c` |
+The identity follows a **60–30–10** balance:
 
-> These are working tokens, not a claim that the identity is final. Review contrast and accessibility before production.
+- **Obsidian — 60%:** deep, near-black foundations that give the storefront its character.
+- **Alabaster — 30%:** warm, crisp light surfaces and readable contrast.
+- **Burnt accent — 10%:** a restrained warm accent for emphasis, key actions, and small details.
 
-## Workspace
+The accent is intentional—not dominant. Maintain strong text contrast in both dark and light contexts. Avoid adding extra accent colours without a clear functional reason.
 
-- `brand/` — brand guidelines and decisions.
-- `assets/logos/` — approved logo exports (SVG and raster variants).
-- `assets/web/` — website, favicon, and social assets.
-- `templates/` — business cards and document templates.
-- `references/` — supplied inspiration and concept material.
+### Typography
 
-## Status
+- **Playfair Display:** expressive editorial headings and selected brand moments.
+- **Manrope:** body copy, navigation, labels, and interface text.
+- **IBM Plex Mono:** prices, technical specifications, and compact data.
 
-The direction and design tokens are recorded. Logo concepts still need review and selection before any mark is treated as final or trademark-cleared.
+Use typography to establish hierarchy. Keep interface copy direct, readable, and free of unnecessary marketing language.
+
+### Logo
+
+The BESPOKE mark uses a distinctive chevron-led symbol. It should remain clean and recognisable at small sizes, work independently of the wordmark, and reproduce clearly in monochrome. Keep clear space around it; do not distort, outline, or add effects to the approved artwork.
+
+## Website experience
+
+The storefront is designed around a straightforward shopping journey:
+
+- Curated product catalogue
+- Product search and discovery
+- Clear product information and pricing
+- Shopping cart
+- WhatsApp-based order enquiries
+
+The website should remain responsive, lightweight, and easy to use. Avoid interface elements that compete with product information or interrupt the path to an order.
+
+## Repository contents
+
+- brand/ — identity guidelines and brand decisions.
+- assets/ — logo, icon, favicon, and other visual assets.
+- templates/ — reusable brand and business materials.
+- Website files — the beta storefront and its supporting assets.
+
+Use existing project files and approved artwork as the source of truth. Do not introduce duplicate logo variants or replace established assets without a deliberate design decision.
+
+## Beta and deployment
+
+The beta website is intended for private review before the production site is published.
+
+1. Make and review changes in this repository.
+2. Use the GitHub Pages preview for beta checks when Pages is enabled and configured.
+3. Test responsive layouts, navigation, search, cart behaviour, product details, and WhatsApp ordering.
+4. Deploy the approved website to **Netlify** for production.
+
+GitHub Pages is a review environment, not a replacement for the planned Netlify production deployment. Keep credentials, private keys, unpublished commercial information, and customer data out of the repository and website source.
+
+## Project status
+
+BESPOKE is in the brand and beta-storefront development stage. The visual direction and core shopping experience are being brought together for review. Treat the identity as a working system until the final assets and production experience have been approved.
+
+---
+
+**BESPOKE by NextGen Technologies**  
+*Technology, thoughtfully chosen.*
