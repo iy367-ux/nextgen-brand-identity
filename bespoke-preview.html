@@ -1840,11 +1840,22 @@ body{background-color:var(--bg);color:var(--text);font-family:var(--body);backgr
 :root[data-theme="light"] body{background-image:radial-gradient(ellipse 900px 500px at 15% -5%,rgba(216,121,69,.055),transparent 60%),radial-gradient(ellipse 700px 500px at 100% 10%,rgba(23,26,24,.025),transparent 60%)}
 header.topbar{background:rgba(23,26,24,.68)}header.topbar.scrolled{background:rgba(23,26,24,.94)}
 :root[data-theme="light"] header.topbar{background:rgba(242,240,233,.72)}:root[data-theme="light"] header.topbar.scrolled{background:rgba(242,240,233,.96)}
-.bespoke-logo{display:flex!important;align-items:center!important;justify-content:flex-start;min-width:0;line-height:1;text-decoration:none}
-.bespoke-lockup{display:block;width:248px;height:auto;max-height:56px;object-fit:contain;object-position:left center;filter:invert(1)}
-:root[data-theme="light"] .bespoke-lockup{filter:none}
-header.topbar.scrolled .bespoke-lockup{width:218px}
-@media(max-width:520px){.bespoke-lockup{width:190px;max-height:44px}header.topbar.scrolled .bespoke-lockup{width:176px}}
+/* Match the approved live-site logo sizing and theme treatment. */
+.topbar .logo img.bespoke-lockup{
+  display:block;width:245px;height:auto;max-width:245px;max-height:58px;
+  object-fit:contain;object-position:left center;
+}
+:root[data-theme="dark"] .topbar .logo img.bespoke-lockup{
+  filter:invert(1) grayscale(1) brightness(1.8);
+}
+.topbar.scrolled .logo img.bespoke-lockup{width:218px;max-width:218px;max-height:52px}
+@media(max-width:760px){
+  .topbar .logo img.bespoke-lockup{width:195px;max-width:195px}
+}
+@media(max-width:520px){
+  .topbar .logo img.bespoke-lockup{width:168px;max-width:168px;max-height:48px}
+  .topbar.scrolled .logo img.bespoke-lockup{width:160px;max-width:160px}
+}
 .hl-blue{background:none;color:var(--accent-2);-webkit-text-fill-color:currentColor}:root[data-theme="light"] .hl-blue{color:#B85D32}
 button,.btn,.whatsapp-btn,.primary-btn,.checkout-btn{font-family:var(--body)}
 
